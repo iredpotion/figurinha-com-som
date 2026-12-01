@@ -1,0 +1,7 @@
+node_modules/
+sessao/
+previa/
+*.log
+*.tmp
+.DS_Store
+.env
